@@ -241,7 +241,7 @@
 #cmakedefine BZ_PACKAGE_URL @BZ_PACKAGE_URL@
 
 // Define to the version of this package.
-#cmakedefine BZ_PACKAGE_VERSION @BZ_PACKAGE_VERSION@
+#cmakedefine BZ_PACKAGE_VERSION "@BZ_PACKAGE_VERSION@"
 
 // Pad array lengths to SIMD width.
 #cmakedefine BZ_PAD_ARRAYS
