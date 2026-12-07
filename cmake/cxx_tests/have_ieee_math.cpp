@@ -1,7 +1,7 @@
 // DESCRIPTION
 //
 //   Test to check whether the C++ compiler has the double math functions
-//   acosh, asinh, atanh, cbrt, expm1, erf, erfc, isnan, j0, j1, jn, gamma,
+//   acosh, asinh, atanh, cbrt, expm1, erf, erfc, isnan, j0, j1, jn,
 //   lgamma, ilogb, logb, log1p, rint, y0, y1, yn, hypot, nextafter, remainder
 //   and scalb.
 //   In sync with AC_CXX_HAVE_IEEE_MATH (2008-04-12).
@@ -50,10 +50,8 @@ int main() {
     y1(x);
     yn(i,x);
 #   ifdef _THREAD_SAFE
-    gamma_r(x,&i);
     lgamma_r(x,&i);
 #   else
-    gamma(x);
     lgamma(x);
 #   endif
     hypot(x,y);
