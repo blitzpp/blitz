@@ -9,11 +9,15 @@ set(blitz_MAJOR 1)
 set(blitz_MINOR 0)
 set(blitz_PATCH 3)
 set(blitz_VERSION ${blitz_MAJOR}.${blitz_MINOR}.${blitz_PATCH})
-set(BZ_PACKAGE_STRING "${CMAKE_PROJECT_NAME} ${blitz_MAJOR}.${blitz_MINOR}")
 
 #   Set the project
 
 project(blitz VERSION ${blitz_VERSION} LANGUAGES CXX)
+
+# Values substituted into blitz/config.h.  Define these after project() so
+# that the project name and the complete (including patch) version are set.
+set(BZ_PACKAGE_VERSION "${PROJECT_VERSION}")
+set(BZ_PACKAGE_STRING "${PROJECT_NAME} ${PROJECT_VERSION}")
 
 option(BUILD_DOC "Build documentation" OFF)
 option(BUILD_TESTING "Build tests, examples and benchmarks" OFF)
